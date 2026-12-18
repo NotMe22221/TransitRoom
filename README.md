@@ -54,7 +54,8 @@ distant fixed observer. Not to scale.*
 | `SETUP_CHECKLIST.md` | Accounts, Discord, SDK, emulator: steps the user must do. | — |
 | `BUILD_AND_INSTALL.md` | APK build and emulator install steps. | — |
 | `VIDEO_PLAN.md` | 100-second demo video plan. | — |
-| `LICENSE_CHECKLIST.md` | Licence decisions to make before submission. | — |
+| `LICENSE` | MIT licence for this project's own code. | — |
+| `LICENSE_CHECKLIST.md` | Third-party licences to check before submission. | — |
 | `AI_USE_LOG.md` | AI tools, exact model and prompts used. | — |
 | `VERIFICATION.md` | What is installed, what ran, what remains. | — |
 
@@ -81,5 +82,5 @@ and prompts.
 
 ## Licence
 
-Not chosen yet: see [LICENSE_CHECKLIST.md](LICENSE_CHECKLIST.md). The hackathon requires a
-licence visible in the repository's About section.
+[MIT](LICENSE). Third-party components and their licences are tracked in
+[LICENSE_CHECKLIST.md](LICENSE_CHECKLIST.md).

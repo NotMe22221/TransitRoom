@@ -2,19 +2,14 @@
 
 The rules require "relevant licensing, visible at the top of the repository page (in the
 About section)", and that any third-party SDK, API, data or open-source code is used in line
-with its licence. No `LICENSE` file has been added yet: choosing one is your decision.
+with its licence.
 
-## 1. Choose the project licence
+## 1. Project licence
 
-- [ ] Pick a licence for Transit Room's own code. Common choices:
-  - **MIT**: short and permissive.
-  - **Apache-2.0**: permissive with an explicit patent grant.
-  - Proprietary / all rights reserved: allowed, but GitHub then shows no licence badge,
-    and the rules ask for licensing to be visible in the About section.
-- [ ] Add it as `LICENSE` at the repository root (GitHub's "Add file → Create new file →
-      LICENSE" template picker fills the text and makes it show in About).
-- [ ] Put the copyright holder name(s) you want in it.
-- [ ] Check that it shows in the About section on GitHub.
+- [x] Licence chosen: **MIT** (2026-12-17), in `LICENSE` at the repository root.
+- [x] Copyright holder: Karthik Uppala, 2026. Add team members here and in `LICENSE` if
+      others contribute code.
+- [ ] After pushing, check that GitHub shows "MIT license" in the About section.
 - [ ] Note: the rules give the sponsor a licence to *build, run and demonstrate* the project
       for judging and Program events, and to use the video, description, screenshots,
       name and logo for promotion, whatever licence you choose.
