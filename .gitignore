@@ -1,0 +1,26 @@
+# Gradle / build
+.gradle/
+build/
+**/build/
+local.properties
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Android
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing material: never commit
+*.jks
+*.keystore
+keystore.properties
+
+# Local-only notes and downloaded setup source (not redistributed)
+.local/
