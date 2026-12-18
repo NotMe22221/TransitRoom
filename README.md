@@ -6,15 +6,17 @@ dimmer. In Transit Room the learner stands next to a small star system, tilts th
 planet's orbit, changes the planet's size, and watches a floating brightness graph change
 in step with the motion.
 
-Entry for the **Build with AI – PICO Space Program** hackathon:
-**Native Spatial SDK track** (Kotlin), also entered for the **University Cup**
-(the University Cup requires every team member to be a university student or researcher
-aged 18+; see the official rules).
+Being built for the **Build with AI – PICO Space Program** hackathon:
+**Native Spatial SDK track** (Kotlin), intended for the **University Cup**. Not submitted
+yet. University Cup eligibility (every team member a university student or researcher aged
+18+) still has to be confirmed by the entrant.
 
 > **Current status (2026-12-17): math core done and tested; the 3D scene is not built yet.**
 > The PICO tooling was not installed on the development machine yet, so the scene layer
-> is a documented stub (`app/README.md`). See [VERIFICATION.md](VERIFICATION.md) for exactly
-> what has and has not been run.
+> is a documented stub (`app/README.md`). **No APK has been built and nothing has run in the
+> PICO emulator.** The "What the learner does" list below describes the design; the logic
+> behind it exists and is unit-tested in `transit-core`, but the 3D scene doesn't exist yet.
+> See [VERIFICATION.md](VERIFICATION.md) for exactly what has and has not been run.
 
 ## What the learner does
 
@@ -48,7 +50,9 @@ distant fixed observer. Not to scale.*
 
 | Path | What it is | Builds today? |
 | --- | --- | --- |
-| `transit-core/` | Pure Kotlin/JVM: disc overlap, orbit geometry, light curve, lesson state machine (prediction gate, pause/scrub/reset, challenge). No Android or PICO dependency. | **Yes**, 33 unit tests |
+| `transit-core/` | Pure Kotlin/JVM: disc overlap, orbit geometry, light curve, lesson state machine (prediction gate, pause/scrub/reset, challenge). No Android or PICO dependency. | **Yes**, 37 unit tests |
+| `docs/KEY_FUNCTIONS.md` | The three most important functions in plain English, with a quiz. | — |
+| `docs/SUBMISSION_CHECKLIST.md` | Every rule requirement, its status, and what proves it. | — |
 | `app/` | PICO Spatial SDK scene. **Stub**: plan and API-verification table only. | No |
 | `scripts/test-core.ps1` | Runs the core tests on Windows. | — |
 | `SETUP_CHECKLIST.md` | Accounts, Discord, SDK, emulator: steps the user must do. | — |

@@ -21,6 +21,10 @@ Only results that were actually observed are recorded here. "Not run" means not 
 Because the PICO SDK and official sample are not installed, **no PICO API has been
 inspected or called**. The scene is a stub.
 
+A separate setup session ("pico-setup") was started on 2026-12-17 to install the official
+toolchain. Its results are **not recorded here yet**: this table still shows the state
+before it ran.
+
 ## What ran
 
 | Check | Result | Evidence |
@@ -31,6 +35,10 @@ inspected or called**. The scene is a stub.
 | Required scenario: planet behind the star | Pass (flux exactly 1.0 with discs aligned) | "planet behind the star hides nothing …" |
 | Required scenario: centred transit, k = 0.1 → 1 % drop | Pass (flux 0.99 ± 1e-12) | "centred transit with radius ratio 0_1 gives a 1 percent drop" |
 
+| `gradlew.bat clean :transit-core:test --rerun-tasks` after the robustness fixes | **37 tests, 0 failures, 0 skipped**, 2026-12-18T02:02Z (2026-12-17 20:02 Central) | `transit-core/build/test-results/test/*.xml` |
+| New `TransitSessionRobustnessTest` (4 tests) before the fix | All 4 **failed**, confirming the bugs: out-of-range/NaN slider values threw exceptions; a radius change during an open tilt was blamed on the tilt | Gradle console, 2026-12-17 ~19:58 Central |
+| `gradle-wrapper.jar` integrity | SHA-256 matches `https://services.gradle.org/distributions/gradle-8.14.3-wrapper.jar.sha256` | 7d3a4ac4…296172 |
+| Secret scan (`grep` for keys/tokens/passwords/private keys over all tracked and new files) | No matches | 2026-12-17 |
 | `scripts\test-core.ps1 -UseWindowsTrustStore` | BUILD SUCCESSFUL, 2026-12-17 19:26 Central; tests were UP-TO-DATE (not re-executed) | console output |
 
 Notes from the run:

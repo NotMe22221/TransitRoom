@@ -84,8 +84,12 @@ class TransitSession(
     fun pause() { isPlaying = false }
     fun togglePlay() { isPlaying = !isPlaying }
 
-    /** Moves the planet to [targetPhase] (radians, any value; wrapped). Scrubbing pauses playback. */
+    /**
+     * Moves the planet to [targetPhase] (radians, any value; wrapped). Scrubbing pauses playback.
+     * Non-finite values are ignored.
+     */
     fun scrubTo(targetPhase: Double) {
+        if (!targetPhase.isFinite()) return
         isPlaying = false
         phase = TransitModel.wrapPhase(targetPhase)
     }
@@ -103,8 +107,18 @@ class TransitSession(
 
     // ---- parameter controls --------------------------------------------------------
 
+    /**
+     * Sets the planet radius ratio, clamped to the allowed range (UI sliders can overshoot).
+     * Non-finite values are ignored. If a tilt change is open, the radius change is applied to
+     * its baseline too, so the tilt result compares only the effect of the tilt.
+     */
     fun setRadiusRatio(radiusRatio: Double) {
-        params = params.copy(radiusRatio = radiusRatio)
+        if (!radiusRatio.isFinite()) return
+        // The planet must also stay clear of the star: k < a - 1.
+        val upper = minOf(SystemParams.MAX_RADIUS_RATIO, params.orbitRadius - 1.0 - 1e-9)
+        val clamped = radiusRatio.coerceIn(SystemParams.MIN_RADIUS_RATIO, upper)
+        params = params.copy(radiusRatio = clamped)
+        tiltBaseline = tiltBaseline?.copy(radiusRatio = clamped)
     }
 
     /** Step 1 of a tilt change: record the learner's prediction and unlock the tilt control. */
@@ -113,10 +127,15 @@ class TransitSession(
         tiltBaseline = params
     }
 
-    /** Step 2: live update while dragging. Refused until a prediction has been made. */
+    /**
+     * Step 2: live update while dragging. Refused until a prediction has been made.
+     * Values are clamped to [0, 90] degrees; non-finite values leave the orbit unchanged.
+     */
     fun previewTilt(inclinationDeg: Double): TiltResponse {
         if (pendingPrediction == null) return TiltResponse.NeedsPrediction
-        params = params.copy(inclinationDeg = inclinationDeg)
+        if (!inclinationDeg.isFinite()) return TiltResponse.Previewed(params)
+        val clamped = inclinationDeg.coerceIn(SystemParams.MIN_INCLINATION_DEG, SystemParams.MAX_INCLINATION_DEG)
+        params = params.copy(inclinationDeg = clamped)
         return TiltResponse.Previewed(params)
     }
 

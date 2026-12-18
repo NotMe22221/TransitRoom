@@ -52,7 +52,10 @@ values the PICO template produces and fix any step that differs.
 - After building the APK you submit, install **that exact file** on a freshly wiped emulator
   device and repeat the emulator checklist before attaching it to the release.
 
-## 4. Judge testing instructions (draft for the Devpost form)
+## 4. Judge testing instructions (draft for the Devpost form, untested)
+
+Not tried yet: there is no APK. Run these steps yourself on a fresh emulator device before
+pasting them into the form.
 
 1. Install the PICO Emulator by following the official PICO Space Program setup.
 2. Download `TransitRoom-<version>.apk` from the GitHub release.

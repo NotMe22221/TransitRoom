@@ -60,9 +60,45 @@ math module and tests, write a setup checklist, and stub the scene layer.
   the official setup document `https://picospaceprogram.com/setup/native-kotlin.md`.
 - Inventoried the machine's tooling (see `VERIFICATION.md`).
 - Wrote `transit-core` (disc overlap, orbit geometry, light curve, lesson state machine)
-  and 33 unit tests; generated the Gradle wrapper; ran the tests (all passed).
+  and 33 unit tests; generated the Gradle wrapper; ran the tests (all passed). There are 37
+  tests after the follow-up review below.
 - Wrote the scene stub plan (`app/README.md`) without calling any PICO API.
 - Wrote README, setup/licence checklists, build/install steps, video plan, this log.
+
+**Follow-up prompts in the same session (verbatim user messages):**
+
+```text
+Yes, set up PICO
+```
+→ The agent started a separate session to run the official PICO Kotlin setup (results to
+be recorded in `VERIFICATION.md` once that session reports).
+
+```text
+init a git repo for TransitRoom
+```
+```text
+yes pls
+```
+→ `git init`, then the first commit (`3badbe0`). The user chose their work email as the
+commit author.
+
+```text
+add an MIT license
+```
+```text
+yes pls
+```
+→ `LICENSE` (MIT) added and committed (`8513a09`).
+
+**Request relayed from the coordinating session (summary, not verbatim):** make sure no
+sample or fictional data ships and no invented results appear in the docs; run a
+pre-submission review (rules checklist, run tests, fix reproducible issues, check for
+secrets/copied assets/unsupported claims); write `docs/KEY_FUNCTIONS.md` with a quiz;
+commit locally.
+→ The agent added 4 robustness tests that failed and then fixed the code to pass (slider
+clamping, ignoring NaN values, radius change during an open tilt). It also wrote
+`docs/SUBMISSION_CHECKLIST.md` and `docs/KEY_FUNCTIONS.md`, reworded the README, video plan
+and build steps so nothing unrun reads as done, and checked the Gradle wrapper jar's checksum.
 
 **Human review:** _fill in what you checked or changed yourself_
 

@@ -1,5 +1,11 @@
 # 100-second demo video plan
 
+> **PLAN ONLY. Nothing has been recorded, and the app doesn't run yet.** The shots describe
+> what to capture once the scene exists. Numbers in the script (99.00 %, a 1 % drop) are what
+> the unit-tested math predicts, not observed app output. Check every number on screen before
+> using it. The prediction beat (50–66 s) is a script: narrate whatever is actually chosen
+> and shown.
+
 Rules: under 3 minutes, must show the project **running on the PICO Platform or the official
 PICO emulator**, public on YouTube, no third-party trademarks or copyrighted music. Judges
 ask for real captured footage, not AI-generated stand-ins.
@@ -16,7 +22,7 @@ Nothing has been recorded yet.
 | 20–34 s | Planet crosses in front; cursor slides down the graph's dip in sync. Zoom on the readout reaching 99.00 %. | "When the planet passes in front, it hides part of the star. Radius ratio 0.1: a 1 % drop." |
 | 34–42 s | Pause, scrub back and forth through the transit, play. | "Pause and scrub to see exactly where the dip comes from." |
 | 42–50 s | Planet goes behind the star; graph stays flat; label "Planet behind". | "Behind the star it hides nothing." |
-| 50–66 s | Tap tilt: prediction prompt appears; choose "The dip gets shallower"; tilt slightly; result card: "Same depth, but shorter". | "Before tilting, Transit Room asks me to predict. I was wrong: on a uniform star, the depth stays the same; the dip just gets shorter." |
+| 50–66 s | Tap tilt: prediction prompt appears; choose "The dip gets shallower"; tilt slightly; result card: "Same depth, but shorter". | "Before tilting, Transit Room asks me to predict. [Say what the result card actually shows; for this tilt the math predicts: same depth, shorter dip.]" |
 | 66–74 s | Increase planet radius: dip gets deeper. | "A bigger planet blocks more light." |
 | 74–88 s | Start challenge; tilt past the critical angle; dip vanishes; "Challenge solved". | "Challenge: make the dip disappear. Tilt far enough and the planet misses the star entirely." |
 | 88–95 s | Model label close-up. | "It's a simplified model: a uniform star, labelled clearly." |

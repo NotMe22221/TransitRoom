@@ -20,7 +20,7 @@ with its licence.
 | --- | --- | --- | --- | --- | --- |
 | Kotlin stdlib | 2.2.21 | Apache-2.0 | `transit-core` | Yes | [ ] |
 | kotlin-test + JUnit 4.13.2 | test only | Apache-2.0 / EPL-1.0 | tests only, not shipped | n/a | [ ] |
-| Gradle wrapper | 8.14.3 | Apache-2.0 | build | n/a | [ ] |
+| Gradle wrapper | 8.14.3 | Apache-2.0 | build | n/a | [x] `gradle-wrapper.jar` SHA-256 matches Gradle's published checksum (checked 2026-12-17) |
 | PICO Spatial SDK | _tbd_ | PICO developer terms | `app` | read the SDK licence | [ ] |
 | PICO project template | _tbd_ | _tbd_ | `app` scaffold | _tbd_ | [ ] |
 | Any 3D models / textures | _none yet_ | | | | [ ] |
