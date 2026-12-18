@@ -79,8 +79,7 @@ init a git repo for TransitRoom
 ```text
 yes pls
 ```
-→ `git init`, then the first commit (`3badbe0`). The user chose their work email as the
-commit author.
+→ `git init`, then the first commit (now `b58dc4f`, see the email change below).
 
 ```text
 add an MIT license
@@ -88,7 +87,7 @@ add an MIT license
 ```text
 yes pls
 ```
-→ `LICENSE` (MIT) added and committed (`8513a09`).
+→ `LICENSE` (MIT) added and committed (now `17c8f3f`).
 
 **Request relayed from the coordinating session (summary, not verbatim):** make sure no
 sample or fictional data ships and no invented results appear in the docs; run a
@@ -99,6 +98,13 @@ commit locally.
 clamping, ignoring NaN values, radius change during an open tilt). It also wrote
 `docs/SUBMISSION_CHECKLIST.md` and `docs/KEY_FUNCTIONS.md`, reworded the README, video plan
 and build steps so nothing unrun reads as done, and checked the Gradle wrapper jar's checksum.
+Committed as `23e9960`.
+
+**Request relayed from the coordinating session (summary):** change the commit email to the
+user's GitHub noreply address. → Set the repo-local `user.email` to the noreply address and
+rewrote the author/committer email on all three local commits with `git filter-branch`,
+keeping the original dates. Nothing had been pushed. New hashes: `b58dc4f`, `17c8f3f`,
+`23e9960`.
 
 **Human review:** _fill in what you checked or changed yourself_
 
