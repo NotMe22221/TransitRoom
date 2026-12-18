@@ -9,7 +9,8 @@ with its licence.
 - [x] Licence chosen: **MIT** (2026-12-17), in `LICENSE` at the repository root.
 - [x] Copyright holder: Karthik Uppala, 2026. Add team members here and in `LICENSE` if
       others contribute code.
-- [ ] After pushing, check that GitHub shows "MIT license" in the About section.
+- [x] GitHub detects the licence: the API reports "MIT License" for
+      https://github.com/NotMe22221/TransitRoom (2026-12-17).
 - [ ] Note: the rules give the sponsor a licence to *build, run and demonstrate* the project
       for judging and Program events, and to use the video, description, screenshots,
       name and logo for promotion, whatever licence you choose.

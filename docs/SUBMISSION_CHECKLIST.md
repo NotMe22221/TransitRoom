@@ -37,9 +37,9 @@ possible yet · **User** = only you can do it · **Not verified** = can't be che
 
 | # | Requirement | Status | What proves it |
 | --- | --- | --- | --- |
-| 14 | GitHub repo URL with source, assets, and build/run instructions (§4 Submission Requirements) | **Not done:** local repo only, no remote, nothing pushed | GitHub URL |
-| 15 | Licence visible in the repo's About section | Partly: MIT `LICENSE` committed; About section can only be checked after pushing | GitHub repo page |
-| 16 | If private: `@picospaceprogram-judge` added as a read-only collaborator | User · Not done | GitHub collaborators page |
+| 14 | GitHub repo URL with source, assets, and build/run instructions (§4 Submission Requirements) | Partly: public repo https://github.com/NotMe22221/TransitRoom (pushed 2026-12-17); the app source and APK build instructions aren't complete until the scene exists | GitHub URL |
+| 15 | Licence visible in the repo's About section | Done: GitHub API reports `licenseInfo: MIT License` (2026-12-17) | GitHub repo page |
+| 16 | If private: `@picospaceprogram-judge` added as a read-only collaborator | Not needed: the repo is public. Needed only if you make it private | GitHub collaborators page |
 | 17 | Repo and access unchanged until winner announcement (~Feb 25, 2027) | User | Don't push after the deadline |
 | 18 | Build/run instructions in the repo | Partly: `BUILD_AND_INSTALL.md` exists, but its APK steps have **not been run** | A clean-machine run of those steps |
 
